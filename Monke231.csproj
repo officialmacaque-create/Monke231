@@ -14,6 +14,11 @@
     <Managed>$(GamePath)\Gorilla Tag_Data\Managed</Managed>
   </PropertyGroup>
 
+  <!-- The installer is a separate app with its own project. -->
+  <ItemGroup>
+    <Compile Remove="FunniModInstaller\**" />
+  </ItemGroup>
+
   <ItemGroup>
     <Reference Include="BepInEx" HintPath="$(GamePath)\BepInEx\core\BepInEx.dll" Private="false" />
     <Reference Include="0Harmony" HintPath="$(GamePath)\BepInEx\core\0Harmony.dll" Private="false" />

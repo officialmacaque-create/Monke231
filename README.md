@@ -13,7 +13,16 @@
 
 "Legal" means the mod gives you no advantage over other players. It doesn't mean the game's developers approved it, so no mod here is guaranteed to be ban-proof.
 
-## Install
+## Install the easy way
+
+1. Download [Funni Mod Installer](Download/Funni%20Mod%20Installer.exe) and close Gorilla Tag.
+2. Open it and click **Install**.
+
+It installs Monke 231, the newest [Utilla](https://github.com/sirkingbinx/Utilla) and [BepInEx](https://github.com/BepInEx/BepInEx) if you don't have it. Open it again any time to update or remove the mods.
+
+Windows may warn you because the app isn't signed. The full source is in [FunniModInstaller](FunniModInstaller) if you'd rather check it or build it yourself.
+
+## Install by hand
 
 1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64) into your Gorilla Tag folder and run the game once.
 2. Download [Monke231.dll](Download/Monke231.dll).
@@ -38,6 +47,8 @@ dotnet build -c Release
 ```
 
 If your game is somewhere else, add `-p:GamePath="D:\path\to\Gorilla Tag"`. The mod ends up in `bin/Release`.
+
+To build the installer, run the same command inside `FunniModInstaller`.
 
 ## Add a mod
 
